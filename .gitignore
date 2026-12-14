@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-server/
+dist-remotion/
+projects/
+models/
+.env
+studio-settings.json
+*.tar.gz
+*.zip
+*.log
+.DS_Store
